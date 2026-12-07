@@ -4,7 +4,7 @@
 
 | App | Package | Latest version | File |
 |---|---|---|---|
-| GOI Smart Panel | `com.goi.smartpanel` | 0.62 | `apk/goi-smartpanel-0.62.apk` |
+| GOI Smart Panel | `com.goi.smartpanel` | 0.61 | `apk/goi-smartpanel-0.61.apk` |
 | XOS UI 16 | `com.goi.iosui` | 1.40 | `apk/goi-xos-ui-16-1.40.apk` |
 | XOS UI 15 | `com.goi.iosui15` | 15.0.63 | `apk/goi-xos-ui-15-15.0.63.apk` |
 | GOI LiveCam | `com.goi.livecam` | 0.56 | `apk/goi-livecam-0.56.apk` |
