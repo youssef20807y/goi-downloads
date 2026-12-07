@@ -4,10 +4,10 @@
 
 | App | Package | Latest version | File |
 |---|---|---|---|
-| GOI Smart Panel | `com.goi.smartpanel` | 0.60 | `apk/goi-smartpanel-0.60.apk` |
+| GOI Smart Panel | `com.goi.smartpanel` | 0.61 | `apk/goi-smartpanel-0.61.apk` |
 | XOS UI 16 | `com.goi.iosui` | 1.39 | `apk/goi-xos-ui-16-1.39.apk` |
 | XOS UI 15 | `com.goi.iosui15` | 15.0.61 | `apk/goi-xos-ui-15-15.0.61.apk` |
-| GOI LiveCam | `com.goi.livecam` | 0.53 | `apk/goi-livecam-0.53.apk` |
+| GOI LiveCam | `com.goi.livecam` | 0.55 | `apk/goi-livecam-0.55.apk` |
 
 Every build is signed with the original GOI key, so it installs over an older version.
 The apps are Xposed/LSPosed modules: enable the module in LSPosed and set its scope after installing.

@@ -4,10 +4,10 @@
     {
       "name": "GOI Smart Panel",
       "package": "com.goi.smartpanel",
-      "versionName": "0.60",
-      "versionCode": 60,
-      "file": "apk/goi-smartpanel-0.60.apk",
-      "md5": "696cec1433790e7a9f89a17c2015166d"
+      "versionName": "0.61",
+      "versionCode": 61,
+      "file": "apk/goi-smartpanel-0.61.apk",
+      "md5": "e94af531aa84f90e9ff186318aff48d9"
     },
     {
       "name": "XOS UI 16",
@@ -28,10 +28,10 @@
     {
       "name": "GOI LiveCam",
       "package": "com.goi.livecam",
-      "versionName": "0.53",
-      "versionCode": 67,
-      "file": "apk/goi-livecam-0.53.apk",
-      "md5": "403c757fdc0b94b8fad5c388fbeb71db"
+      "versionName": "0.55",
+      "versionCode": 69,
+      "file": "apk/goi-livecam-0.55.apk",
+      "md5": "157bc0edffec8d1778d0fc12dd2f8887"
     }
   ]
 }
