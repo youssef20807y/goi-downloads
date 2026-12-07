@@ -20,10 +20,10 @@
     {
       "name": "XOS UI 15",
       "package": "com.goi.iosui15",
-      "versionName": "15.0.61",
-      "versionCode": 1561,
-      "file": "apk/goi-xos-ui-15-15.0.61.apk",
-      "md5": "382d1e57c23467ecb88d4bbdf82254e3"
+      "versionName": "15.0.62",
+      "versionCode": 1562,
+      "file": "apk/goi-xos-ui-15-15.0.62.apk",
+      "md5": "cac5920919c1b664636de8d329fe42d0"
     },
     {
       "name": "GOI LiveCam",
