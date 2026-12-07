@@ -28,10 +28,10 @@
     {
       "name": "GOI LiveCam",
       "package": "com.goi.livecam",
-      "versionName": "0.51",
-      "versionCode": 65,
-      "file": "apk/goi-livecam-0.51.apk",
-      "md5": "a656b2cb8594b9a7cf126853fcebb04d"
+      "versionName": "0.53",
+      "versionCode": 67,
+      "file": "apk/goi-livecam-0.53.apk",
+      "md5": "403c757fdc0b94b8fad5c388fbeb71db"
     }
   ]
 }
