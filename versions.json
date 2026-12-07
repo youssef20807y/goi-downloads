@@ -4,10 +4,10 @@
     {
       "name": "GOI Smart Panel",
       "package": "com.goi.smartpanel",
-      "versionName": "0.58",
-      "versionCode": 58,
-      "file": "apk/goi-smartpanel-0.58.apk",
-      "md5": "74bacf211c1eb0bec6bc37dfaefd3817"
+      "versionName": "0.60",
+      "versionCode": 60,
+      "file": "apk/goi-smartpanel-0.60.apk",
+      "md5": "696cec1433790e7a9f89a17c2015166d"
     },
     {
       "name": "XOS UI 16",
